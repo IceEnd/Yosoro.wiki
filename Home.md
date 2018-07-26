@@ -2,4 +2,4 @@ Welcome to the Yosoro wiki!
 
 ## TOC
 
-[Image Hosting](https://github.com/IceEnd/Yosoro/wiki/Image-Hosting)
+[Image Hosting(图床)](https://github.com/IceEnd/Yosoro/wiki/Image-Hosting)
