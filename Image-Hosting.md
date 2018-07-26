@@ -1,3 +1,3 @@
-# Image Hosting
+Image Hosting Settings
 
 ## GitHub
