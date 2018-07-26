@@ -20,5 +20,5 @@ Full control of private repositories & Full control of repository hooks.
 
 ### Step.2 Configure basic information.
 
-![2018-07-27.01.13.03-image.png](https://raw.githubusercontent.com/IceEnd/Yosoro-Img/img/yosoro/2018-07-27.01.13.03-image.png)
+![2018-07-27.01.18.18-image.png](https://raw.githubusercontent.com/IceEnd/Yosoro-Img/img/yosoro/2018-07-27.01.18.18-image.png)
 
