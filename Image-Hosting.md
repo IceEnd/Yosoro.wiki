@@ -4,9 +4,21 @@ Image Hosting Settings
 
 [简体中文](https://github.com/IceEnd/Yosoro-Img)
 
-### Demo
+## Demo
 
-![2018-07-26.18.39.43-test.gif](https://raw.githubusercontent.com/IceEnd/Yosoro-Img/img/2018/2018-07-26.18.39.43-test.gif)
+![image](https://raw.githubusercontent.com/IceEnd/Yosoro-Img/img/yosoro/2018-07-27.00.47.27-image.gif)
 
-1. Generator new token
+## Config
+
+### Step.1 Generate new token
+
+Access this [address](https://github.com/settings/tokens/new), and generate new token.
+
+Full control of private repositories & Full control of repository hooks.
+
+![2018-07-27.01.11.39-image.png](https://raw.githubusercontent.com/IceEnd/Yosoro-Img/img/yosoro/2018-07-27.01.11.39-image.png)
+
+### Step.2 Configure basic information.
+
+![2018-07-27.01.13.03-image.png](https://raw.githubusercontent.com/IceEnd/Yosoro-Img/img/yosoro/2018-07-27.01.13.03-image.png)
 
