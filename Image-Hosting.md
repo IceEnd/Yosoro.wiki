@@ -6,6 +6,8 @@ Image Hosting Settings
 
 ### Demo
 
+Drag the image into the editor or use the shortcut `ctrl+v` to upload the image.
+
 ![image](https://raw.githubusercontent.com/IceEnd/Yosoro-Img/img/yosoro/2018-07-27.00.47.27-image.gif)
 
 ### Config
