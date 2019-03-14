@@ -31,7 +31,7 @@ Full control of private repositories & Full control of repository hooks.
 
 ## Weibo
 
-Supports both password and cookie authorization methods, you can choose the picture quality.
+Supports both password and cookie authorization, you can choose the picture quality.
 
 ![20190125145800-image.png](https://ws1.sinaimg.cn/large/dcaa3cb4ly1fziu7x8elxj219t0u0ag2.jpg)
 
