@@ -4,9 +4,6 @@ According to your needs, choose the platform you like.
 
 ![20190125150218-image.png](https://ws1.sinaimg.cn/large/dcaa3cb4gy1fziucdx8unj217e06k74q.jpg)
 
-- [Github](#Github)
-- [Weibo](#Weibo)
-- [SM.MS](#SM.MS)
 
 ## GitHub
 
